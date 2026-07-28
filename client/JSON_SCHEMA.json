@@ -1,0 +1,75 @@
+{
+  "weekly_summary": {
+    "summary": "",
+    "classification": "Confirmed Fact | Client Reported | AI Inference | Missing Information",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "nutrition": {
+    "status": "",
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "exercise": {
+    "status": "",
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "sleep": {
+    "status": "",
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "water_intake": {
+    "status": "",
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "symptoms_stress": {
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "engagement": {
+    "level": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "key_barriers": [
+    {
+      "barrier": "",
+      "evidence": ""
+    }
+  ],
+  "pending_actions": [
+    {
+      "action": "",
+      "owner": "Coach | Client",
+      "status": "Pending"
+    }
+  ],
+  "risk_flags": [
+    {
+      "risk": "",
+      "severity": "Low | Medium | High",
+      "evidence": ""
+    }
+  ],
+  "coach_recommendation": {
+    "summary": "",
+    "classification": "",
+    "confidence": 0.0,
+    "evidence": []
+  },
+  "review_status": "pending"
+}
