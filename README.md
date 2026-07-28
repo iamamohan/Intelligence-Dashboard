@@ -1,4 +1,4 @@
-# ProgressIQ – AI-Powered Client Intelligence Dashboard
+# ProgressIntel – AI-Powered Client Intelligence Dashboard
 
 ProgressIQ is an AI-powered Client Intelligence Dashboard that transforms unstructured health coaching conversations into structured, evidence-based insights. Built using Google Gemini AI, the platform helps health coaches quickly understand client progress, identify risks, and make informed decisions while maintaining human oversight.
 
@@ -115,7 +115,7 @@ To improve the reliability of generated insights, the application follows these 
 ## Live Prototype
 
 **Prototype:**  
-https://intelligence-dashboard-self.vercel.app/
+https://progressintel.vercel.app/
 
 ---
 
